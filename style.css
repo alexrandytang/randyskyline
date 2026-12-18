@@ -23,10 +23,11 @@ h1 {
 }
 
 h2 {
-    font-family: system-ui, sans-serif;
+    /* font-family: system-ui, sans-serif; */
+    font-family: "Arial", Courier, monospace;
     font-weight: 425;
-    color: rgb(54, 148, 80);
-    font-size: 0.17em;
+    color: rgb(230, 160, 220);
+    font-size: 0.22em;
     white-space: nowrap;
     /* font-variant: small-caps; */
     margin-bottom: 5px;
@@ -37,7 +38,7 @@ p {
     color: rgb(236, 186, 111);
     font-size: 0.4em;
     white-space: nowrap;
-    font-variant: small-caps;
+    /* font-variant: small-caps; */
     margin: 0 auto;
 }
 
@@ -55,9 +56,19 @@ p {
     margin: 0.5em 0;
 }
 
+.gallery img:nth-child(odd) {
+    transform: translateX(-5px);
+    border: 0.5px solid rgb(164, 222, 238);
+}
+
+.gallery img:nth-child(even) {
+    transform: translateX(5px);
+    border: 0.5px solid rgb(255, 255, 255);
+}
+
 @media (max-width: 600px) {
     header {
-        padding: 20px;
+        padding: 15px 15px 10px;
     }
 
     /* h1 {
@@ -73,12 +84,3 @@ p {
     }
 }
 
-.gallery img:nth-child(odd) {
-    transform: translateX(-5px);
-    border: 0.5px solid rgb(68, 183, 214);
-}
-
-.gallery img:nth-child(even) {
-    transform: translateX(5px);
-    border: 0.5px solid rgb(255, 255, 255);
-}
